@@ -1,0 +1,35 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #17241f; background: #f5f7f0; line-height: 1.6; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 56rem; margin: auto; padding: 2rem 1.15rem; }
+header { padding-bottom: 1.6rem; border-bottom: 1px solid #aeb9af; }
+h1, h2, h3 { line-height: 1.14; margin: 0 0 .65rem; }
+h1 { max-width: 14ch; font-size: clamp(2.5rem, 8vw, 4.65rem); letter-spacing: -.055em; }
+h2 { font-size: clamp(1.5rem, 5vw, 2.2rem); letter-spacing: -.03em; }
+h3 { font-size: 1.15rem; }
+p, li { max-width: 68ch; }
+p { margin: .55rem 0 1rem; }
+.lead { font-size: 1.15rem; max-width: 44ch; }
+.eyebrow { font-weight: 650; color: #355b4a; }
+a { color: #13503b; text-underline-offset: .17em; }
+a:focus-visible, input:focus-visible { outline: 3px solid #a34410; outline-offset: 3px; }
+.button, .text-link { display: inline-flex; align-items: center; min-height: 44px; margin: .3rem .6rem .3rem 0; }
+.button { background: #164b37; color: white; border-radius: .4rem; padding: .55rem 1rem; text-decoration: none; font-weight: 700; }
+.dates { display: grid; gap: .75rem; margin: 1.4rem 0 .6rem; }
+.dates div { border-left: 3px solid #367759; padding-left: .65rem; }
+.dates dt { font-weight: 750; }
+.dates dd { margin: 0; }
+.small { font-size: .94rem; }
+section, footer { padding-top: 1.8rem; }
+#checker { margin: 1.4rem 0 .5rem; padding: 1.25rem; background: #e8f0e5; border: 1px solid #aeb9af; border-radius: .5rem; }
+label { font-weight: 700; display: block; }
+input { font: inherit; max-width: 100%; margin-top: .55rem; min-height: 44px; }
+input::file-selector-button { font: inherit; padding: .5rem; color: #164b37; }
+ul, ol { padding-left: 1.35rem; }
+#results:empty { display: none; }
+#results li { margin-bottom: .35rem; }
+.guide li { padding-left: .35rem; margin: 1.15rem 0; }
+.guide li::marker { color: #13503b; font-weight: 750; }
+footer { margin-top: 1.5rem; border-top: 1px solid #aeb9af; }
+code { overflow-wrap: anywhere; }
+@media (min-width: 38rem) { main { padding: 3.5rem 2rem; } .dates { grid-template-columns: repeat(3, 1fr); } #checker { padding: 1.6rem; } }
