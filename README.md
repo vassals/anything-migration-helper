@@ -27,8 +27,17 @@ The static page reads the ZIP central directory using the browser File API. It d
 
 From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs`, then open `http://127.0.0.1:8000`. Only serve the `docs` folder; keep real exports somewhere else. For tests, use `node --test` (Node.js 22+). Fixtures are synthetic and contain no real data.
 
-## Thanks and urgent help
+## Support the project
 
-Thanks for using this tool. Bug reports and improvements are welcome. No wallet addresses are published.
+If the helper saved you time, an optional tip is welcome. [Open the support section](https://vassals.github.io/anything-migration-helper/#support) to copy an address. Always double-check the asset and network before sending.
+
+| Network and asset | Address |
+| --- | --- |
+| EVM (ETH / BNB / USDC / USDT) | `0x4270576a87DA56553394cB18f83893d076db7037` |
+| Solana (SOL / USDC SPL) | `C77QsYWRUedfQ1US7CrQWzsEkR6WrHhEFeVWYrxEdjVt` |
+| Tron (USDT TRC-20) | `TEm6brM8ah5VPL2Hn3q69EUWmozxrqGjBm` |
+| Bitcoin (BTC mainnet) | `bc1q6pmkcmmsg6txjhcqfnqqz03ag40qdx5kmsel83` |
+
+## Urgent help
 
 Need urgent migration help? [Open an Issue](https://github.com/vassals/anything-migration-helper/issues/new) with your framework, target host, what fails, and a redacted error. Don’t attach an export, database or credentials. This is a community project, not official Anything support.

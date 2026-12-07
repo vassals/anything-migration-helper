@@ -39,10 +39,21 @@
 <li><h3>Switch only after verification</h3><p>For a live app, plan a short write freeze or final database sync before switching DNS. Update OAuth callbacks and webhook URLs, then test with an existing user. If using Stripe, Anything says to release its Stripe account only after the replacement is live. For a domain purchased through Anything, see the <a href="https://www.anything.com/docs/closure#move-your-domain">December 11 and December 28 transfer instructions</a>.</p></li>
 </ol>
 </section>
+<section id="support" aria-labelledby="support-title">
+<h2 id="support-title">Support the project</h2>
+<p>If this helper saved you time, a tip is welcome but never required. Double-check the asset and network before sending.</p>
+<dl class="wallets">
+<div><dt>EVM (ETH / BNB / USDC / USDT)</dt><dd><code id="wallet-evm">0x4270576a87DA56553394cB18f83893d076db7037</code><button type="button" data-wallet="wallet-evm" aria-label="Copy EVM address" hidden>Copy</button></dd></div>
+<div><dt>Solana (SOL / USDC SPL)</dt><dd><code id="wallet-solana">C77QsYWRUedfQ1US7CrQWzsEkR6WrHhEFeVWYrxEdjVt</code><button type="button" data-wallet="wallet-solana" aria-label="Copy Solana address" hidden>Copy</button></dd></div>
+<div><dt>Tron (USDT TRC-20)</dt><dd><code id="wallet-tron">TEm6brM8ah5VPL2Hn3q69EUWmozxrqGjBm</code><button type="button" data-wallet="wallet-tron" aria-label="Copy Tron address" hidden>Copy</button></dd></div>
+<div><dt>Bitcoin (BTC mainnet)</dt><dd><code id="wallet-bitcoin">bc1q6pmkcmmsg6txjhcqfnqqz03ag40qdx5kmsel83</code><button type="button" data-wallet="wallet-bitcoin" aria-label="Copy Bitcoin address" hidden>Copy</button></dd></div>
+</dl>
+<p id="copy-status" role="status" class="small"></p>
+</section>
 <footer>
 <h2>Need urgent migration help?</h2>
 <p><a href="https://github.com/vassals/anything-migration-helper/issues/new">Open a GitHub Issue</a> with your target host, framework and a redacted error. Never attach your export, database, or secret values.</p>
-<p>Thanks for using the helper. Feedback, fixes and reproducible reports are welcome. No wallet addresses are published.</p>
+<p>Thanks for using the helper. Feedback, fixes and reproducible reports are welcome.</p>
 <p class="small"><a href="https://github.com/vassals/anything-migration-helper">Source code</a> · Not affiliated with Anything.</p>
 </footer>
 </main>

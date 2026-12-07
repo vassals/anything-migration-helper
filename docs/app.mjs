@@ -1,4 +1,5 @@
 import { inspectZip } from './zip.mjs';
+import { copyWallet } from './clipboard.mjs';
 
 const input = document.querySelector('#zip');
 const status = document.querySelector('#status');
@@ -41,3 +42,21 @@ input.addEventListener('change', async () => {
     if (id === generation) input.value = '';
   }
 });
+
+const copyStatus = document.querySelector('#copy-status');
+for (const button of document.querySelectorAll('[data-wallet]')) {
+  const address = document.getElementById(button.dataset.wallet);
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    copyStatus.textContent = '';
+    copyStatus.textContent = await copyWallet(address.textContent, navigator.clipboard, () => {
+      const selection = window.getSelection();
+      if (!selection) return false;
+      const range = document.createRange();
+      range.selectNodeContents(address);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      return true;
+    });
+  });
+}
