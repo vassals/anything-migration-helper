@@ -9,6 +9,7 @@
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./style.css">
 <script type="module" src="./app.mjs"></script>
+<script type="module" src="./support.mjs"></script>
 </head>
 <body>
 <main>
@@ -42,7 +43,33 @@
 <footer>
 <h2>Need urgent migration help?</h2>
 <p><a href="https://github.com/vassals/anything-migration-helper/issues/new">Open a GitHub Issue</a> with your target host, framework and a redacted error. Never attach your export, database, or secret values.</p>
-<p>Thanks for using the helper. Feedback, fixes and reproducible reports are welcome. No wallet addresses are published.</p>
+<section id="support" aria-labelledby="support-title">
+<h2 id="support-title">Support this project</h2>
+<p>Thanks for using the helper. If it saved you time, an optional tip helps support its maintenance. Double-check the asset, network and address before sending.</p>
+<ul class="wallets">
+<li id="wallet-evm" class="wallet">
+<h3>EVM <span>ETH / BNB / USDC / USDT</span></h3>
+<code>0x4270576a87DA56553394cB18f83893d076db7037</code>
+<button type="button" data-network="EVM" aria-label="Copy EVM address" hidden>Copy address</button>
+</li>
+<li id="wallet-solana" class="wallet">
+<h3>Solana <span>SOL / USDC (SPL)</span></h3>
+<code>C77QsYWRUedfQ1US7CrQWzsEkR6WrHhEFeVWYrxEdjVt</code>
+<button type="button" data-network="Solana" aria-label="Copy Solana address" hidden>Copy address</button>
+</li>
+<li id="wallet-tron" class="wallet">
+<h3>Tron <span>USDT (TRC-20)</span></h3>
+<code>TEm6brM8ah5VPL2Hn3q69EUWmozxrqGjBm</code>
+<button type="button" data-network="Tron" aria-label="Copy Tron address" hidden>Copy address</button>
+</li>
+<li id="wallet-bitcoin" class="wallet">
+<h3>Bitcoin <span>BTC (mainnet)</span></h3>
+<code>bc1q6pmkcmmsg6txjhcqfnqqz03ag40qdx5kmsel83</code>
+<button type="button" data-network="Bitcoin" aria-label="Copy Bitcoin address" hidden>Copy address</button>
+</li>
+</ul>
+<p id="copy-status" role="status" aria-live="polite"></p>
+</section>
 <p class="small"><a href="https://github.com/vassals/anything-migration-helper">Source code</a> · Not affiliated with Anything.</p>
 </footer>
 </main>

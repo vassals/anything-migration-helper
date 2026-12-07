@@ -29,6 +29,34 @@ From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1 --di
 
 ## Thanks and urgent help
 
-Thanks for using this tool. Bug reports and improvements are welcome. No wallet addresses are published.
+Thanks for using this tool. Bug reports and improvements are welcome.
 
 Need urgent migration help? [Open an Issue](https://github.com/vassals/anything-migration-helper/issues/new) with your framework, target host, what fails, and a redacted error. Don’t attach an export, database or credentials. This is a community project, not official Anything support.
+
+## Support this project
+
+If the helper saved you time, tips are welcome and entirely optional. Double-check the asset, network and address before sending. Copy an address from a code block or use the buttons on the [live support page](https://vassals.github.io/anything-migration-helper/#support).
+
+**EVM — ETH / BNB / USDC / USDT** · [Copy on the site](https://vassals.github.io/anything-migration-helper/#wallet-evm)
+
+```text
+0x4270576a87DA56553394cB18f83893d076db7037
+```
+
+**Solana — SOL / USDC (SPL)** · [Copy on the site](https://vassals.github.io/anything-migration-helper/#wallet-solana)
+
+```text
+C77QsYWRUedfQ1US7CrQWzsEkR6WrHhEFeVWYrxEdjVt
+```
+
+**Tron — USDT (TRC-20)** · [Copy on the site](https://vassals.github.io/anything-migration-helper/#wallet-tron)
+
+```text
+TEm6brM8ah5VPL2Hn3q69EUWmozxrqGjBm
+```
+
+**Bitcoin — BTC (mainnet)** · [Copy on the site](https://vassals.github.io/anything-migration-helper/#wallet-bitcoin)
+
+```text
+bc1q6pmkcmmsg6txjhcqfnqqz03ag40qdx5kmsel83
+```
